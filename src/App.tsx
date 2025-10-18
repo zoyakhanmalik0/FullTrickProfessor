@@ -1,7 +1,7 @@
 import { MessageCircle, Users, TrendingUp, Zap, CheckCircle } from 'lucide-react';
 
 function App() {
-  const whatsappChannelLink = 'https://whatsapp.com/channel/YOUR_CHANNEL_ID';
+  const whatsappChannelLink = 'https://whatsapp.com/channel/0029Vb7MeVh11ulSYHVKEs0I';
 
   const features = [
     {
